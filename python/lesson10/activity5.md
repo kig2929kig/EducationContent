@@ -1,6 +1,7 @@
 ### @explicitHints true
 ### @hideIteration true 
-# Row by row.
+
+# 한 줄씩 이동하기
 
 ```python
 agent.move(FORWARD, 5)
@@ -25,5 +26,7 @@ while True:
     pass
 ```
 
-## Step 1
-Can you make the Agent move over every block in the area sideways, row by row, without it turning? 
+## 1단계
+에이전트가 방향을 회전하지 않고 옆으로 이동하면서
+해당 구역의 모든 블록을 한 줄씩 지나가도록
+코드를 작성해 보세요.
