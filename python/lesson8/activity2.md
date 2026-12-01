@@ -1,6 +1,6 @@
 ### @explicitHints true
 
-# Activity 2 - Breaking boulders.
+# 활동 2 - 바위 제거하기
 
 ```python
 agent.destroy(FORWARD)
@@ -16,39 +16,46 @@ else:
     pass
 ```
 
-## Step 1
-**Part 1:** Write some code to make the Agent move forward while breaking and collecting each **stone** block in its way.
+## 1단계
+**파트 1:** 에이전트가 앞으로 이동하면서
+이동 경로에 있는 모든 **돌(STONE)** 블록을
+파괴하고 수집하도록 코드를 작성하세요.
+
 ### ~ tutorialhint
-Agent inspect condition command structure:  
+에이전트의 블록 검사 조건식 구조는 다음과 같습니다.
+
 ```python
 agent.inspect(AgentInspection.BLOCK, DIRECTION) == BLOCK_TYPE
 ```
 
-## Step 2 
-**Part 2:** Add to the code to now make the Agent till and plant saplings on the **grass** blocks.  
+## 2단계 
+**파트 2:** 에이전트가 **잔디(GRASS)** 블록의 땅을
+경작하고 묘목을 심도록 코드를 추가하세요.
+
 ### ~ tutorialhint
-Agent inspect condition command structure:  
+에이전트의 블록 검사 조건식 구조는 다음과 같습니다.
+
 ```python
 agent.inspect(AgentInspection.BLOCK, DIRECTION) == BLOCK_TYPE
 ```
 
 ```template
-//Place your functions below #
-//Replace with comment about function below                  |Part 1   
-//Declare function 1                                         |Part 1
-//Make the Agent destroy the block forward                   |Part 1
+//아래에 함수를 작성하세요.
+//함수의 역할을 설명하는 주석 작성                    |파트 1
+//첫 번째 함수 정의하기                              |파트 1
+//에이전트의 앞에 있는 블록 파괴하기                  |파트 1
     agent.move(FORWARD, 1)
-//Replace with comment about function below                          |Part 2   
-//Declare function 2                                                 |Part 2
-//Make the Agent move forward                                        |Part 2
-//Make the Agent till back                                           |Part 2
-//Make the Agent place back                                          |Part 2
-//Replace the lines below with your code #  
-//For loop set to 12                                         |Part 1
-//If else conditional with Agent inspect condition for STONE |Part 1
-//Call function for removing rocks                           |Part 1
-//Elif conditional with Agent inspect condition for GRASS            |Part 2            
-//Call function for planting trees                                   |Part 2
-//Else part of if else conditional                           |Part 1
-//Make the Agent move forward                                |Part 1          
+//함수의 역할을 설명하는 주석 작성                           |파트 2
+//두 번째 함수 정의하기                                     |파트 2
+//에이전트를 앞으로 이동시키기                              |파트 2
+//에이전트의 뒤쪽 땅 경작하기                               |파트 2
+//에이전트의 뒤쪽에 묘목 심기                               |파트 2
+//아래 주석을 알맞은 코드로 바꾸세요.
+//12번 반복하는 for 반복문 작성                      |파트 1
+//STONE 블록 검사 조건을 사용하는 if else 조건문 작성 |파트 1
+//바위를 제거하는 함수 호출하기                      |파트 1
+//GRASS 블록 검사 조건을 사용하는 elif 조건문 작성          |파트 2
+//나무를 심는 함수 호출하기                                 |파트 2
+//if else 조건문의 else 부분 작성                   |파트 1
+//에이전트를 앞으로 이동시키기                       |파트 1
 ```
