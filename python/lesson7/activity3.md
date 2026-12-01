@@ -1,6 +1,6 @@
 ### @explicitHints true
 
-# Activity 3 - Home reconstruction. 
+# 활동 3 - 주택 재건하기
 
 ```python
 agent.turn(LEFT_TURN)
@@ -11,32 +11,43 @@ while True:
       pass
 ```
 
-## Step 1
-**Part 1:** Write some code to make the Agent follow the guideline of Redstone dust and place blocks to its left to make the small house's foundation.
-Use **two** `||loops:while||` loops with **two** sequences, one for the straight sections and one for the outside corners. 
+## 1단계
+**파트 1:** 에이전트가 레드스톤 가루로 표시된 경로를 따라
+이동하면서 왼쪽에 블록을 설치하여 작은 집의 기초를
+만들도록 코드를 작성하세요.
 
-## Step 2 
-**Part 2:** Add to the code to make the Agent build the foundation of a larger house. Write a additional `||loops:while||` loop with 
-an additional sequences for the inside corners.  
+두 개의 `||loops:while||` 반복문을 사용하고,
+직선 구간과 바깥쪽 모서리를 처리하는
+두 개의 명령어 실행 순서를 작성하세요.
+
+## 2단계 
+**파트 2:** 에이전트가 더 큰 집의 기초를 만들 수 있도록
+코드를 추가하세요.
+
+안쪽 모서리를 처리하기 위해
+`||loops:while||` 반복문과 명령어 실행 순서를
+추가로 작성하세요.
+
 ### ~ tutorialhint 
-When writing the sequence for the inside corners it needs to include a part where 
-the Agent needs to move one block beyond the outline to place a block, and then move back. 
+안쪽 모서리를 처리할 때는 에이전트가
+집의 윤곽선보다 한 블록 더 앞으로 이동하여
+블록을 설치한 다음, 다시 뒤로 이동해야 합니다.
 
 ```template
-//Replace the lines below with your code #    
-//While loop 1 with an Agent detect condition |Part 1
-//Make the Agent place a block to its left    |Part 1       
-//Make the Agent move forward                 |Part 1 
-//While loop 2 with an Agent detect condition |Part 1
+//아래 주석을 알맞은 코드로 바꾸세요.
+//블록 감지 조건을 사용하는 첫 번째 while 반복문 작성 |파트 1
+//에이전트의 왼쪽에 블록 설치                        |파트 1
+//에이전트를 앞으로 이동시키기                       |파트 1
+//블록 감지 조건을 사용하는 두 번째 while 반복문 작성 |파트 1
 agent.turn(LEFT_TURN)
-//Make the Agent move forward                 |Part 1
-//End of while loop 2
-//While loop 3 with an Agent detect condition         |Part 2
-//Make the Agent place a block to its left            |Part 2        
-//Make the Agent move forward                         |Part 2
-//Make the Agent place a block to its left            |Part 2        
-//Make the Agent move back                            |Part 2
-//Make the Agent turn right                           |Part 2                 
-//End of while loop 3
-//End of while loop 1                        
+//에이전트를 앞으로 이동시키기                       |파트 1
+//두 번째 while 반복문 종료
+//블록 감지 조건을 사용하는 세 번째 while 반복문 작성 |파트 2
+//에이전트의 왼쪽에 블록 설치                        |파트 2
+//에이전트를 앞으로 이동시키기                       |파트 2
+//에이전트의 왼쪽에 블록 설치                        |파트 2
+//에이전트를 뒤로 이동시키기                         |파트 2
+//에이전트를 오른쪽으로 회전시키기                   |파트 2
+//세 번째 while 반복문 종료
+//첫 번째 while 반복문 종료
 ```
