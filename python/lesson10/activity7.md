@@ -1,6 +1,7 @@
 ### @explicitHints true
 ### @hideIteration true 
-# Pumpkin or melon? 
+
+# 호박일까, 수박일까?
 
 ```python
 agent.move(FORWARD, 5)
@@ -25,5 +26,9 @@ while True:
     pass
 ```
 
-## Step 1
-Make the Agent move forward to the gold block while breaking the melons but leaving the pumpkins alone. 
+## 1단계
+에이전트가 앞으로 이동하면서 수박 블록만 파괴하고,
+호박 블록은 그대로 남겨 두도록 코드를 작성하세요.
+
+에이전트가 마지막 금 블록에 도달할 때까지
+이 작업을 수행하도록 프로그래밍하세요.
