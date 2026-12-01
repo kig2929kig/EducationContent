@@ -1,6 +1,6 @@
 ### @explicitHints true
 
-# Activity 3 - Pasture of trees. 
+# 활동 3 - 나무가 가득한 초원 만들기
 
 ```python
 agent.turn(RIGHT_TURN)
@@ -18,44 +18,58 @@ elif:
     pass
 ```
 
-## Step 1
-**Part 1:** Write three new functions with different sequences, one to make the Agent **move forward**, one to **turn left**, and one to **turn right**. 
-Then use these functions in a `||loops:for||` loop to make the Agent pass over every block in the area, row by row, until it reaches the gold block.
+## 1단계
+**파트 1:** 서로 다른 명령어 실행 순서를 가진
+세 개의 새로운 함수를 작성하세요.
 
-## Step 2 
-**Part 2:** Add to the code to make the Agent till the grass blocks that it passes over and plant a sapling.
-Do this by adding an `||logic:if else||` conditional, that inspects for grass blocks, in the function that moves the Agent forward. 
+각 함수는 다음과 같은 역할을 수행합니다.
+
+- 에이전트를 **앞으로 이동시키는 함수**
+- 에이전트를 **왼쪽으로 회전시키는 함수**
+- 에이전트를 **오른쪽으로 회전시키는 함수**
+
+작성한 함수들을 `||loops:for||` 반복문에서 사용하여
+에이전트가 해당 구역의 모든 블록을 한 줄씩 지나가면서
+마지막 금 블록에 도달하도록 코드를 작성하세요.
+
+## 2단계 
+**파트 2:** 에이전트가 지나가는 잔디 블록의 땅을
+경작하고 묘목을 심도록 코드를 추가하세요.
+
+에이전트를 앞으로 이동시키는 함수에
+잔디 블록을 검사하는 `||logic:if else||` 조건문을
+추가하여 구현하세요.
 
 ```template
-//Place your functions below #  
-//Add to the comment below, as it has now changed             |Part 2
-//Replace with comment about function below           |Part 1    
-//Declare function 1                                  |Part 1
-//For loop 1 set to 9                                 |Part 1
-//If else conditional with Agent inspect condition            |Part 2
-//Add function that plants saplings                           |Part 2
-//Place the command below in the else part of the conditional |Part 2
-//Make the Agent move forward                         |Part 1
-//End of loop 1
-//Replace with comment about function below           |Part 1    
-//Declare function 2                                  |Part 1
-//Make the Agent turn right                           |Part 1
-//Make the Agent move forward                         |Part 1
-//Make the Agent turn right                           |Part 1
-//Replace with comment about function below           |Part 1    
-//Declare function 3                                  |Part 1
-//Make the Agent turn left                            |Part 1
+//아래에 함수를 작성하세요.
+//함수의 기능이 변경되었으므로 아래 주석 수정하기       |파트 2
+//함수의 역할을 설명하는 주석 작성               |파트 1
+//첫 번째 함수 정의하기                         |파트 1
+//9번 반복하는 첫 번째 for 반복문 작성           |파트 1
+//블록 검사 조건을 사용하는 if else 조건문 작성        |파트 2
+//묘목을 심는 함수 호출하기                           |파트 2
+//아래 명령어를 조건문의 else 부분에 배치하기          |파트 2
+//에이전트를 앞으로 이동시키기                   |파트 1
+//첫 번째 반복문 종료
+//함수의 역할을 설명하는 주석 작성               |파트 1
+//두 번째 함수 정의하기                         |파트 1
+//에이전트를 오른쪽으로 회전시키기               |파트 1
+//에이전트를 앞으로 이동시키기                   |파트 1
+//에이전트를 오른쪽으로 회전시키기               |파트 1
+//함수의 역할을 설명하는 주석 작성               |파트 1
+//세 번째 함수 정의하기                         |파트 1
+//에이전트를 왼쪽으로 회전시키기                 |파트 1
     agent.move(FORWARD, 1)
-//Make the Agent turn left                            |Part 1
-//Replace with comment about function below                   |Part 2 
-//Declare function 4                                          |Part 2
-//Make the Agent move forward                                 |Part 2
-//Make the till back                                          |Part 2
-//Make the place back                                         |Part 2
-//Replace the lines below with your code #
-//For loop 2 set to 4                                 |Part 1
-//Call function to make Agent move forward            |Part 1
-//Call function to make Agent turn right              |Part 1
-//Call function to make Agent move forward            |Part 1
-//Call function to make Agent turn left               |Part 1                       
+//에이전트를 왼쪽으로 회전시키기                 |파트 1
+//함수의 역할을 설명하는 주석 작성                     |파트 2
+//네 번째 함수 정의하기                               |파트 2
+//에이전트를 앞으로 이동시키기                         |파트 2
+//에이전트의 뒤쪽 땅 경작하기                          |파트 2
+//에이전트의 뒤쪽에 묘목 심기                          |파트 2
+//아래 주석을 알맞은 코드로 바꾸세요.
+//4번 반복하는 두 번째 for 반복문 작성           |파트 1
+//에이전트를 앞으로 이동시키는 함수 호출하기      |파트 1
+//에이전트를 오른쪽으로 회전시키는 함수 호출하기  |파트 1
+//에이전트를 앞으로 이동시키는 함수 호출하기      |파트 1
+//에이전트를 왼쪽으로 회전시키는 함수 호출하기    |파트 1
 ```
