@@ -1,6 +1,6 @@
 ### @explicitHints true
 
-# Activity 1 - One row at a time. 
+# 활동 1 - 한 줄씩 나무 심기
 
 ```python
 agent.till(RIGHT)
@@ -8,42 +8,51 @@ agent.move(FORWARD, 5)
 agent.set_slot(1)
 ```
 
-## Step 1
-**Part 1:** Write some code to make the Agent move forward while tilling and planting saplings, on the **grass** blocks, to its left. Example of 
-function structure: 
+## 1단계
+**파트 1:** 에이전트가 앞으로 이동하면서 왼쪽에 있는
+**잔디 블록**의 땅을 경작하고 묘목을 심도록 코드를 작성하세요.
+
+다음은 함수 구조의 예시입니다.
+
 ```python
 def function_name():
     agent.till(RIGHT)
 ```
 
 ### ~ tutorialhint 
-Remember to describe, in a comment, what your function does.  
+작성한 함수가 어떤 역할을 하는지
+주석으로 설명하는 것을 잊지 마세요.
 
-## Step 2 
-**Part 2:** Add to the code to make the Agent use fertilizer on the saplings, **6** times each.
+## 2단계 
+**파트 2:** 에이전트가 각각의 묘목에 비료를
+**6번씩** 사용하도록 코드를 추가하세요.
+
 ### ~ tutorialhint 
-The Agent has fertilizer in its **second** inventory slot. Switch between the Agent's **first** and **second** slots using the `||agent:set active slot||`
-command.  
+에이전트의 인벤토리 **두 번째** 슬롯에는 비료가 들어 있습니다.
+
+`||agent:set active slot||` 명령어를 사용하여
+에이전트의 인벤토리 **첫 번째** 슬롯과 **두 번째** 슬롯을
+전환할 수 있습니다.
 
 ```template
-//Replace with your functions below #
-//Replace with comment about function below   |Part 1   
-//Declare your function                       |Part 1
-//Set the Agent's inventory slot to 1                 |Part 2
-//Make the Agent till to its left             |Part 1
-//Make the Agent place a sapling to its left  |Part 1
-//Set the Agent's inventory slot to 2                 |Part 2
-//Make the Agent place fertilizer to its left         |Part 2
-//Make the Agent place fertilizer to its left         |Part 2
-//Make the Agent place fertilizer to its left         |Part 2
-//Make the Agent place fertilizer to its left         |Part 2
-//Make the Agent place fertilizer to its left         |Part 2
-//Make the Agent place fertilizer to its left         |Part 2
-//Replace the lines below with your code #    
+//아래 주석을 알맞은 함수 코드로 바꾸세요.
+//함수의 역할을 설명하는 주석 작성             |파트 1
+//함수 정의하기                              |파트 1
+//에이전트의 인벤토리 슬롯을 1번으로 설정            |파트 2
+//에이전트의 왼쪽 땅 경작하기                  |파트 1
+//에이전트의 왼쪽에 묘목 심기                  |파트 1
+//에이전트의 인벤토리 슬롯을 2번으로 설정            |파트 2
+//에이전트의 왼쪽에 비료 사용하기                    |파트 2
+//에이전트의 왼쪽에 비료 사용하기                    |파트 2
+//에이전트의 왼쪽에 비료 사용하기                    |파트 2
+//에이전트의 왼쪽에 비료 사용하기                    |파트 2
+//에이전트의 왼쪽에 비료 사용하기                    |파트 2
+//에이전트의 왼쪽에 비료 사용하기                    |파트 2
+//아래 주석을 알맞은 코드로 바꾸세요.
 agent.move(FORWARD, 1)
-//Call your function                          |Part 1
-//Make the Agent move forward                 |Part 1
-//Call your function                          |Part 1
-//Make the Agent move forward                 |Part 1
-//Call your function                          |Part 1                 
+//작성한 함수 호출하기                        |파트 1
+//에이전트를 앞으로 이동시키기                 |파트 1
+//작성한 함수 호출하기                        |파트 1
+//에이전트를 앞으로 이동시키기                 |파트 1
+//작성한 함수 호출하기                        |파트 1
 ```
