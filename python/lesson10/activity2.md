@@ -1,7 +1,7 @@
 ### @explicitHints true
 ### @hideIteration true 
 
-# Blinding lights. 
+# 눈부신 조명 만들기
 
 ```python
 agent.move(FORWARD, 5)
@@ -26,9 +26,13 @@ while True:
     pass
 ```
 
-## Step 1
-Make the Agent place the Redstone lamps in its inventory on top of the Redstone blocks while walking forwards on the walkway to the gold block.
+## 1단계
+에이전트가 통로를 따라 앞으로 이동하면서
+금 블록에 도달할 때까지 레드스톤 블록 위에
+레드스톤 조명을 설치하도록 코드를 작성하세요.
+
+설치에 필요한 레드스톤 조명은
+에이전트의 인벤토리에 들어 있습니다.
 
 ### ~ tutorialhint
-Try using a loop.
-
+반복문을 사용해 보세요.
