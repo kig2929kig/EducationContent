@@ -1,6 +1,7 @@
 ### @explicitHints true
 ### @hideIteration true 
-# Diamond rush. 
+
+# 다이아몬드 찾기
 
 ```python
 agent.move(FORWARD, 5)
@@ -25,11 +26,21 @@ while True:
     pass
 ```
 
-## Step 1
-Delete the quotes (**'**) from the begining and end of each line. 
-Finish the code so that the Agent moves towards the gold block and counts each diamond block it passes over.   
-At the end, when the Agent reaches to the gold block, the Agent should then place the number of diamond blocks it passed over, in front of it, 
-,one by one. These blocks will be automatically stacked by a piston.  
+## 1단계
+먼저 각 줄의 시작과 끝에 있는
+작은따옴표(**'**)를 삭제하세요.
+
+에이전트가 금 블록을 향해 이동하면서
+지나가는 다이아몬드 블록의 개수를 세도록
+코드를 완성하세요.
+
+에이전트가 금 블록에 도착하면,
+지나온 다이아몬드 블록의 개수만큼
+자신의 앞에 다이아몬드 블록을 하나씩 설치하도록 하세요.
+
+설치된 다이아몬드 블록은 피스톤에 의해
+자동으로 위로 쌓이게 됩니다.
+
 ```template
 'diamond = 0'
 'for index in range(11):'
