@@ -1,6 +1,7 @@
 ### @explicitHints true
 ### @hideIteration true 
-# Activity 2 - Firebreak. 
+
+# 활동 2 - 방화벽 만들기
 
 ```python
 agent.turn(LEFT_TURN)
@@ -11,21 +12,27 @@ while True:
       pass
 ```
 
-## Step 1
-Write some code to make the Agent move forward when there is Redstone dust in front of it.
-While moving forward the Agent should make a one-block high wall to its left.
-When it encounters a change in terrain height the Agent needs to move up and continue the wall.
+## 1단계
+에이전트의 앞에 레드스톤 가루가 있을 때
+앞으로 이동하도록 코드를 작성하세요.
+
+에이전트는 앞으로 이동하면서 왼쪽에
+높이가 1블록인 방화벽을 만들어야 합니다.
+
+지형의 높이가 달라지는 곳에 도달하면
+에이전트가 위로 이동하여 계속해서
+방화벽을 만들도록 코드를 작성하세요.
 
 ```template
-//Replace the lines below with your code #
-//While loop 1 with an Agent detect Redstone condition 
-//While loop 2 with an Agent detect block condition 
+//아래 주석을 알맞은 코드로 바꾸세요.
+//레드스톤 감지 조건을 사용하는 첫 번째 while 반복문 작성
+//블록 감지 조건을 사용하는 두 번째 while 반복문 작성
 agent.place(LEFT)
-//Make the Agent move up                            
-//Make the Agent place a block to its left         
-//Make the Agent move forward
-//End of while loop 2
-//Make the Agent place a block to its left         
-//Make the Agent move forward
-//End while loop 1                         
+//에이전트를 위로 이동시키기
+//에이전트의 왼쪽에 블록 설치
+//에이전트를 앞으로 이동시키기
+//두 번째 while 반복문 종료
+//에이전트의 왼쪽에 블록 설치
+//에이전트를 앞으로 이동시키기
+//첫 번째 while 반복문 종료
 ```
