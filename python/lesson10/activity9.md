@@ -1,6 +1,7 @@
 ### @explicitHints true
 ### @hideIteration true 
-# The Agent labyrinth.
+
+# 에이전트의 미로 탈출
 
 ```python
 agent.move(FORWARD, 5)
@@ -25,9 +26,23 @@ while True:
     pass
 ```
 
-## Step 1
-Navigate the Agent through the maze. Write some code to use the colored blocks as forward, left, and right control directions for the Agent to move in.
-Then control the Agent to the end of the maze by standing on the colored blocks. 
+## 1단계
+에이전트가 미로를 통과할 수 있도록 코드를 작성하세요.
+
+색깔이 있는 블록을 에이전트의 이동을 제어하는
+방향 버튼으로 사용하세요.
+
+각각의 색깔 블록에 다음 이동 기능을 설정하세요.
+
+- 앞으로 이동
+- 왼쪽으로 이동
+- 오른쪽으로 이동
+
+플레이어가 색깔 블록 위에 올라서면
+에이전트가 해당 방향으로 이동하도록 프로그래밍하세요.
+
+그런 다음 색깔 블록을 이용하여 에이전트를 조작하고,
+미로의 출구까지 이동시키세요.
 
 ### ~ tutorialhint
-Try using a endlessly repeating while loop.
+계속해서 반복 실행되는 while 무한 반복문을 사용해 보세요.
