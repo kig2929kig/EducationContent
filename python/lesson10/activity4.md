@@ -1,7 +1,7 @@
 ### @explicitHints true
 ### @hideIteration true 
 
-# Spring arrival
+# 봄이 찾아왔어요
 
 ```python
 agent.move(FORWARD, 5)
@@ -26,10 +26,19 @@ while True:
     pass
 ```
 
-## Step 1
-In the coding window you have a been given a code that does not work. Delete the quotes (**'**) from the begining and end of each line. 
-This code is supposed to plant flowers on each block of grass by making the Agent move through the area row by row.
-Can you finish the code by adding a conditional and debugging the main loop?
+## 1단계
+코딩 창에는 정상적으로 실행되지 않는 코드가
+미리 작성되어 있습니다.
+
+먼저 각 줄의 시작과 끝에 있는
+작은따옴표(**'**)를 삭제하세요.
+
+이 코드는 에이전트가 해당 구역을 한 줄씩 이동하면서
+모든 잔디 블록에 꽃을 심도록 만들어진 코드입니다.
+
+조건문을 추가하고, 메인 반복문의 오류를 찾아 수정하여
+프로그램을 완성해 보세요.
+
 ```template
 'for index in range(4):'
 '   for index2 in range(8):'
@@ -47,4 +56,3 @@ Can you finish the code by adding a conditional and debugging the main loop?
 '   agent.move(FORWARD, 1)'
 '   agent.turn(LEFT_TURN)'
 ```
-
