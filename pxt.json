@@ -266,7 +266,8 @@
         "computing/unit-2/lesson-3.md",
         "computing/unit-3/lesson-1.md",
         "main.py",
-        "tutorial-info-cache.json"
+        "tutorial-info-cache.json",
+        "_locales/ko-KR/tutorials/variable/novice/jump_py.md"
     ],
     "targetVersions": {
         "target": "2.2.14",
