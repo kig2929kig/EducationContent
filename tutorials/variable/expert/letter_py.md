@@ -1,8 +1,8 @@
-# Letter Printing: Python
+# 블록으로 글자 출력하기: Python
 
 ## Step 1
 
-Code an ``||player:on chat||`` command and name it **mix**, which contains a ``||variables: new variable||`` called **starting_world_position** that is set to ``||player:player world position||``.
+**mix**라는 채팅 명령을 만들고 **starting_world_position** 변수에 플레이어의 현재 월드 좌표를 저장하세요.
 
 ```python
 def on_chat():
@@ -12,7 +12,7 @@ player.on_chat("mix", on_chat)
 
 ## Step 2
 
-Add code to ``||blocks:print||`` a variable **word1** out of ``||blocks:grass||`` blocks at the position **(0,0,0)**, facing **West**.
+``||blocks:print||``를 이용해 **word1**을 잔디 블록으로 **(0, 0, 0)** 위치에서 서쪽 방향으로 출력하세요.
 
 ```python
     starting_world_position = player.position()
@@ -22,8 +22,8 @@ player.on_chat("mix", on_chat)
 
 ## Step 3
 
-Set the variable **starting_world_ position** to **(0,0,0)**. Set the variable **word1** to "rail".
-  
+**starting_world_position**을 초기화하고 **word1**에 문자열 **"rail"**을 저장하세요. 원문은 초기 위치를 (0, 0, 0)으로 설명하며 예제 코드는 별도로 초기화합니다.
+
 ```python
 starting_world_position: Position = None
 word1 = ""
@@ -32,7 +32,7 @@ word1 = "rail"
 
 ## Step 4
 
-Create another ``||player:on chat||`` command and name it **mix2**. Inside this command, ``||blocks:print||`` the variable **word1** out of **smooth sandstone** at position **(0,0,0)**, facing **West**. Also, ensure that the **starting_world_ position** variable is set to ``||player: player world position||``. 
+**mix2**라는 채팅 명령을 만드세요. **word1**을 매끄러운 사암으로 **(0, 0, 0)** 위치에서 서쪽으로 출력하고, **starting_world_position**에 현재 월드 좌표를 저장하세요.
 
 ```python
  def on_chat2():
@@ -43,7 +43,7 @@ player.on_chat("mix2", on_chat2)
 
 ## Step 5
 
-Inside the ``||player:on chat||`` **mix2** command, ``||blocks:print||`` a new **word2** variable out of **purple wool** at position **0,0,0**, facing **West**. 
+**mix2**에 **word2**를 보라색 양털로 **(0, 0, 0)** 위치에서 서쪽으로 출력하는 코드를 추가하세요.
 
 ```python
 def on_chat2():
@@ -55,7 +55,7 @@ player.on_chat("mix2", on_chat2)
 
 ## Step 6
 
-Outside of the ``||player:on chat||`` commands, set a new variable with the name **word2**.
+채팅 명령 밖에 **word2** 변수를 만들고 **"road"**를 저장하세요.
 
 ```python
 starting_world_position: Position = None
@@ -67,7 +67,7 @@ word2 = "road"
 
 ## Step 7
 
-Add ``||blocks:print|`` both **word1** and **word2** variables **lapiz lazuli** at position **(0,0,0)**, facing **West** to the **mix2** ``||player:on chat||`` command.
+**mix2**에 **word1**과 **word2**를 연결하여 청금석 블록으로 **(0, 0, 0)** 위치에서 서쪽 방향으로 출력하는 코드를 추가하세요.
 
 ```python
 def on_chat2():
@@ -80,7 +80,7 @@ player.on_chat("mix2", on_chat2)
 
 ## Step 8
 
-Create code that will ``||blocks:print||`` the alphabet when the player is **flying**. You will need to set the **alphabet** variable to “ABCDEFGHIJKLMNOPQ”.
+플레이어가 **비행(fly)**할 때 실행되는 이벤트를 만들고 **alphabet** 변수에 **"ABCDEFGHIJKLMNOPQ"**를 저장하세요.
 
 ```python
 def travelled_fly():
@@ -90,7 +90,7 @@ def travelled_fly():
 
 ## Step 9
 
-Have the printing of the alphabet to start with a **random letter** each time and ``||blocks:print||`` in **pumpkin** blocks at the position of **(-5, 2, 0)**, facing **West**.
+**RandomLetter**에 **0~12** 사이의 난수를 저장하고 해당 인덱스의 글자를 호박 블록으로 **(-5, 2, 0)** 위치에서 서쪽 방향으로 출력하세요.
 
 ```python
 def travelled_fly():
@@ -102,7 +102,7 @@ player.on_travelled(FLY, travelled_fly)
 
 ## Step 10
 
-Set the **alphabet** and **RandomLetter** variables. For consistency, we set them in the same location we set all the other variables.
+**alphabet**과 **RandomLetter**를 다른 변수들과 같은 위치에서 초기화하세요.
 
 ```python
 RandomLetter = 0
@@ -116,8 +116,7 @@ word2 = "road"
 
 ## Step 11
 
-Go into Minecraft and test all of your code.
-
+Minecraft에서 작성한 모든 코드를 실행해 보세요.
 
 ```python
 def on_chat():

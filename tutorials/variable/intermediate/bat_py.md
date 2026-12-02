@@ -1,7 +1,8 @@
-# Bat Cave: Python
+# 박쥐 동굴: Python
 
 ## Step 1
-Add an ``||player:on chat||`` command and name it **cave**.
+
+채팅 명령 ``||player:on chat||``을 만들고 이름을 **cave**로 지정하세요.
 
 ```python
 def on_chat():
@@ -11,7 +12,7 @@ player.on_chat("cave", on_chat)
 
 ## Step 2
 
-Code the player to  ``||player:say||``by typing **"Dig a cave"**, and drag it into the ``||player:on chat||`` command.
+``||player:say||``로 **"Dig a cave"**라는 메시지를 출력하세요.
 
 ```python
 def on_chat(): 
@@ -21,7 +22,7 @@ player.on_chat("cave", on_chat)
 
 ## Step 3
 
-Set the time of day to **day**.
+게임 시간을 **낮(day)**으로 설정하세요.
 
 ```python
 def on_chat(): 
@@ -32,7 +33,7 @@ player.on_chat("cave", on_chat)
 
 ## Step 4
 
-Code the player to ``||blocks:fill with||`` an **air** block with these positions: **from  = -1.0,-1** and **to = 1,2,1**. Code it to **replace**.
+``||blocks:fill with||``를 사용해 **(-1, 0, -1)**부터 **(1, 2, 1)**까지의 영역을 **공기(AIR)** 블록으로 교체하세요.
 
 ```python
 def on_chat(): 
@@ -44,7 +45,7 @@ player.on_chat("cave", on_chat)
 
 ## Step 5
 
-Repeat the fill step **50** times.
+블록 채우기 작업을 **50번** 반복하세요.
 
 ```python
 def on_chat():
@@ -57,7 +58,7 @@ player.on_chat("cave", on_chat)
 
 ## Step 6
 
-Set a ``||variables:new variable||`` and name it **bat_cave**, then set that variable to the  ``||player:player world position||``.
+**bat_cave** 변수를 만들고 플레이어의 현재 월드 좌표를 저장하세요. 예제 코드에서는 **batcave**라는 이름을 사용합니다.
 
 ```python
         batcave: Position = None
@@ -72,7 +73,7 @@ player.on_chat("cave", on_chat)
 
 ## Step 7
 
-Code the player to ``||player:say||`` “You have 10 seconds to go out before the bats arrive.”
+``||player:say||``를 이용해 박쥐가 나타나기까지 10초 남았다는 메시지를 출력하세요.
 
 ```python
 batcave = player.position()
@@ -82,7 +83,7 @@ player.on_chat("cave", on_chat)
 
 ## Step 8
 
-``||loops: Pause||`` the code for **10** seconds (10,000 ms).
+``||loops:pause||``로 **10초(10,000ms)** 동안 대기하세요.
 
 ```python
 player.say("You have 10 seconds to get out before the bats arrive.")
@@ -92,7 +93,7 @@ player.on_chat("cave", on_chat)
 
 ## Step 9
 
-After the pause, code the player to say **“Watch out for bats!”**.
+대기가 끝나면 박쥐를 조심하라는 메시지를 출력하세요.
 
 ```python
     loops.pause(10000)
@@ -102,7 +103,7 @@ player.on_chat("cave", on_chat)
 
 ## Step 10
 
-Set the ``||gameplay:time||`` to **dusk**.
+게임 시간을 **해질녘(dusk)**으로 설정하세요.
 
 ```python
 gameplay.timeSet(gameplay.time(DUSK))
@@ -110,7 +111,7 @@ gameplay.timeSet(gameplay.time(DUSK))
 
 ## Step 11
 
-``||mobs:Spawn||`` a bat at the **bat_cave** variable.
+``||mobs:spawn||``을 사용하여 저장한 동굴 좌표에 박쥐를 소환하세요.
 
 ```python
 gameplay.time_set(gameplay.time(DUSK))
@@ -120,7 +121,7 @@ player.on_chat("cave", on_chat)
 
 ## Step 12
 
-Repeat the **bat** ``||mobs:spawn animal||`` **200** times.
+박쥐 소환을 **200번** 반복하세요.
 
 ```python
 for index2 in range(200):
@@ -130,7 +131,7 @@ player.on_chat("cave", on_chat)
 
 ## Step 13
 
-Go into Minecraft and type **cave** in the chat to see all the code run.
+Minecraft 채팅창에 **cave**를 입력하여 전체 코드를 실행해 보세요.
 
 ```python
 batcave: Position = None 

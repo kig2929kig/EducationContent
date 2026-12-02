@@ -1,7 +1,8 @@
-# Bat Cave: Blocks
+# 박쥐 동굴: 블록
 
 ## Step 1
-Rename the existing ``||player:on chat||`` command **cave**.
+
+기존 ``||player:on chat||`` 블록의 이름을 **cave**로 변경하세요.
 
 ```blocks
 player.onChat("cave", function () {
@@ -10,7 +11,7 @@ player.onChat("cave", function () {
 
 ## Step 2
 
-Get a  ``||player:player say||`` command, type **"Dig a cave"**, and drag it into the ``||player:on chat||`` command.
+``||player:player say||`` 블록에 **"Dig a cave"**를 입력하고 채팅 명령 안에 넣으세요.
 
 ```blocks
 player.onChat("cave", function () {
@@ -20,7 +21,7 @@ player.onChat("cave", function () {
 
 ## Step 3
 
-Get a ``||gameplay:time set||`` block, set it **day**, and drag it into the ``||player:on chat||`` **cave** command — below the ``||player:say||`` command.
+``||gameplay:time set||`` 블록을 **낮(day)**으로 설정하고 메시지 출력 아래에 배치하세요.
 
 ```blocks
 player.onChat("cave", function () {
@@ -31,7 +32,7 @@ player.onChat("cave", function () {
 
 ## Step 4
 
-Get a ``||blocks:fill with||`` block and select an **air** block with these positions: **from -1.0,-1** and **to 1,2,1**. Set it to **replace**.
+``||blocks:fill with||``를 사용해 **(-1, 0, -1)**부터 **(1, 2, 1)**까지의 영역을 **공기(AIR)** 블록으로 교체하세요.
 
 ```blocks
 player.onChat("cave", function () {
@@ -48,7 +49,7 @@ player.onChat("cave", function () {
 
 ## Step 5
 
-Get a ``||loops:repeat||`` loop and set it to **50** times. Drag the ``||blocks:fill with||`` **air** block into the loop, then drag the entire ``||loops:repeat||`` loop into the ``||player:on chat||`` **cave** command below the ``||gameplay:time set||`` **day** command.
+``||loops:repeat||``를 **50번**으로 설정하세요. 공기 블록 채우기를 반복문 안에 넣고, 시간 설정 아래에 배치하세요.
 
 ```blocks
 player.onChat("cave", function () {
@@ -67,8 +68,7 @@ player.onChat("cave", function () {
 
 ## Step 6
 
-Get a ``||variables:set variable||`` and assign it a new variable called **bat_cave**.  Get a ``||player:player world position||`` and drag it into the **bat_cave** variable. 
-Drag the newly completed ``||variables:set variable||`` **bat_cave** into the ``||player:on chat||`` command **cave** below the ``||loops:repeat||`` loop **50**.
+``||variables:set variable||``로 동굴 위치를 저장할 변수를 만드세요. ``||player:player world position||``을 변수에 넣고 50회 반복문 아래에 배치하세요. 예제의 변수명은 **batcave**입니다.
 
 ```blocks
 let batcave: Position = null
@@ -89,7 +89,7 @@ player.onChat("cave", function () {
 
 ## Step 7
 
-Get a  ``||player:say||`` block and code it as “You have 10 seconds to go out before the bats arrive.” Drag it into the ``||player:on chat||`` **cave** command below the **bat_cave** variable.
+``||player:say||``로 박쥐가 나타나기까지 10초 남았다는 메시지를 출력하고 위치 변수 설정 아래에 배치하세요.
 
 ```blocks
 player.say("You have 10 seconds to get out before the bats arrive.")
@@ -97,7 +97,7 @@ player.say("You have 10 seconds to get out before the bats arrive.")
 
 ## Step 8
 
-Get a ``||loops: pause||`` loop and set it to **10** seconds (10,000 ms). Drag this loop into the end of the ``||player:on chat||`` command.
+``||loops:pause||``를 **10초(10,000ms)**로 설정하여 채팅 명령 끝에 배치하세요.
 
 ```blocks
 player.say("You have 10 seconds to get out before the bats arrive.")
@@ -107,7 +107,7 @@ player.on_chat("cave", on_chat)
 
 ## Step 9
 
-Get another ``||player:player say||``command and code the player to say, “Watch out for bats!”. Drag the newly completed ``||player:player say||`` into the ``||player:on chat||`` command at the end. 
+``||player:player say||``로 박쥐를 조심하라는 메시지를 출력하세요. 대기 블록 아래에 배치합니다.
 
 ```blocks
 loops.pause(10000)
@@ -117,7 +117,7 @@ player.on_chat("cave", on_chat)
 
 ## Step 10
 
-Duplicate the ``||gameplay:time set||`` **day** (from step 3) and set it to **dusk**. Drag it into the end of the ``||player:on chat||`` command.
+3단계의 시간 설정 블록을 복제해 **해질녘(dusk)**으로 설정하고 끝에 배치하세요.
 
 ```blocks
 gameplay.timeSet(gameplay.time(DUSK))
@@ -125,7 +125,7 @@ gameplay.timeSet(gameplay.time(DUSK))
 
 ## Step 11
 
-Get a ``||mobs:spawn animal||`` block and drag it into the workspace, select **bat** and assign the **bat_cave** variable.
+``||mobs:spawn animal||``에서 **박쥐**를 선택하고 동굴 위치 변수를 지정하세요.
 
 ```blocks
 mobs.spawn(BAT, batcave)
@@ -133,7 +133,7 @@ mobs.spawn(BAT, batcave)
 
 ## Step 12
 
-Next, repeat the **bat** ``||mobs:spawn animal||`` step. Get a ``||loops:repeat||`` loop and set it to **200** times. Drag the **bat** into the loop. Drag the entire loop into the ``||player:on chat||`` **cave** command below the ``||gameplay:time set||`` **dusk** block.
+``||loops:repeat||``를 **200번**으로 설정하고 박쥐 소환 블록을 넣으세요. 해질녘 설정 아래에 배치하세요.
 
 ```blocks
 for (let index = 0; index < 200; index++) {
@@ -143,7 +143,7 @@ for (let index = 0; index < 200; index++) {
 
 ## Step 13
 
-Go into Minecraft and type **cave** in the chat to see all the code run.
+Minecraft 채팅창에 **cave**를 입력하여 전체 코드를 실행해 보세요.
 
 ```blocks
 let batcave: Position = null
