@@ -1,7 +1,8 @@
-# Letter Printing: Blocks
+# 블록으로 글자 출력하기: 블록
 
 ## Step 1
-Create an ``||player:on chat||`` command and name it **mix** that contains a ``||variables: new variable||`` called **starting_world_position**. Set this ``||variable:variable||`` to ``||player:player world position||``.
+
+``||player:on chat||`` 블록을 만들고 **mix**로 지정하세요. **starting_world_position** 변수를 만들어 ``||player:player world position||``을 저장하세요.
 
 ```blocks
 player.onChat("mix", function () {
@@ -11,7 +12,7 @@ player.onChat("mix", function () {
 
 ## Step 2
 
-Add the code to ``||blocks:print||`` a variable **word1** out of ``||blocks:grass||`` blocks at the position **(0,0,0)**, facing **West**.
+``||blocks:print||``를 이용해 **word1**을 잔디 블록으로 **(0, 0, 0)** 위치에서 서쪽 방향으로 출력하세요.
 
 ```blocks
 player.onChat("mix", function () {
@@ -27,7 +28,7 @@ player.onChat("mix", function () {
 
 ## Step 3
 
-Add an ``||loops:on start||`` and insert a new variable **word1**. Set the variable to **"rail"**. Set the variable **starting_world_ position** to **(0,0,0)**.
+``||loops:on start||``에 **word1** 변수를 추가하고 **"rail"**을 저장하세요. **starting_world_position**도 초기화하세요. 원문은 (0, 0, 0)을 제시하며 예제는 null로 초기화합니다.
 
 ```blocks
 Let starting_world_position: Position = null
@@ -37,7 +38,7 @@ word1 = "rail"
 
 ## Step 4
 
-Create an ``||player:on chat||`` command and name it **mix2**. Add another ``||variables: variable||``, set it to the **starting_world_ position**, then set it to ``||player:player world position||``. Drag that variable into the ``||player:on chat||`` **mix2** command. Inside the ``||player:on chat||`` command, add a ``||blocks:print||`` block and assign it the variable **word1** out of **smooth sandstone** at position **(0,0,0)**, facing **West**. Drag **word1** directly beneath the  **starting_world_ position** variable.
+``||player:on chat||`` 블록을 만들고 **mix2**로 지정하세요. **starting_world_position**에 플레이어의 현재 위치를 저장하는 블록과 **word1**을 매끄러운 사암으로 **(0, 0, 0)**에서 서쪽으로 출력하는 ``||blocks:print||``를 추가하세요.
 
 ```blocks
 player.onChat("mix2", function () {
@@ -53,7 +54,7 @@ player.onChat("mix2", function () {
 
 ## Step 5
 
-Add another ``||blocks:print||`` block and assign it the variable **word2** out of **purple wool** at position **0,0,0**, facing **West**. Drag **word2** directly beneath the **word1** variable.
+``||blocks:print||``를 추가하고 **word2**를 보라색 양털로 **(0, 0, 0)**에서 서쪽으로 출력하세요. word1 출력 아래에 배치하세요.
 
 ```blocks
 player.onChat("mix2", function () {
@@ -75,7 +76,7 @@ player.onChat("mix2", function () {
 
 ## Step 6
 
-Add another ``||variables:variable||``, select **word2** and assign the string "road" to it. Drag the **word2** variable into the ``||loops:on start||`` command directly beneath the **word1** variable.
+``||loops:on start||``에 **word2**를 추가하고 **"road"**를 저장하세요. word1 설정 아래에 배치하세요.
 
 ```blocks
 let starting_world_position: Position = null
@@ -87,7 +88,7 @@ word2 = "road"
 
 ## Step 7
 
-Add another ``||blocks:print||``command, insert a ``||text:join||`` block and assign both **word1** and **word2**. Set the ``||blocks:print||`` to **lapiz lazuli** at position **(0,0,0)**, facing **West**. Drag the complete ``||blocks:print|`` into the ``||player:on chat||`` **mix2** command directly beneath the **word2** variable. 
+``||text:join||``으로 **word1**과 **word2**를 연결한 뒤 ``||blocks:print||``로 청금석 블록을 사용해 **(0, 0, 0)**에서 서쪽으로 출력하세요. mix2의 word2 출력 아래에 넣으세요.
 
 ```blocks
 player.onChat("mix2", function () {
@@ -115,7 +116,7 @@ player.onChat("mix2", function () {
 
 ## Step 8
 
-Get an ``||player:on player walk||`` block and set it to **fly**. Create a new variable with the name **alphabet**, then assign it the text string **"ABCDEFGHIJKLMNOPQ"**. Drag this variable into the ``||player:on player fly||`` block.
+``||player:on player walk||``를 **fly**로 바꾸고, **alphabet**에 **"ABCDEFGHIJKLMNOPQ"**를 저장하는 블록을 넣으세요.
 
 ```blocks
 player.onTravelled(FLY, function () {
@@ -125,8 +126,7 @@ player.onTravelled(FLY, function () {
 
 ## Step 9
 
-Add another ``||variables: variable||`` **RandomLetter**. Get a ``||math:pick random||`` block and set the range from **0** to **12**. Then, insert the complete ``||math:pick random||`` block into the **RandomLetter** variable.
-
+**RandomLetter** 변수를 만들고 ``||math:pick random||`` 범위를 **0~12**로 설정해 변수에 넣으세요. 예제처럼 호박 블록으로 해당 글자를 출력합니다.
 
 ```blocks
 player.onTravelled(FLY, function () {
@@ -143,7 +143,7 @@ player.onTravelled(FLY, function () {
 
 ## Step 10
 
-Set the **alphabet** and **RandomLetter** variables. For consistency, we set them in the same location we set all the other variables.
+**alphabet**과 **RandomLetter**를 다른 변수들과 같은 위치에서 초기화하세요.
 
 ```blocks
 let RandomLetter = 0
@@ -157,7 +157,7 @@ word2 = "road"
 
 ## Step 11
 
-Go into Minecraft and test all of your code.
+Minecraft에서 작성한 모든 코드를 실행해 보세요.
 
 ```blocks
 player.onChat("mix", function () {
@@ -208,3 +208,4 @@ let word1 = ""
 word1 = "rail"
 word2 = "road"
 ```
+

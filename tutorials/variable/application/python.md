@@ -1,7 +1,8 @@
-# Tutorial
+# 지속 가능한 집 건축하기: Python
 
 ## Step 1
-Build a sustainable house with code! Use this starter code to get you going!
+
+코드로 지속 가능한 집을 지어 보세요! 아래 시작 코드를 활용하여 건축을 시작하세요.
 
 ```python
 def on_chat():
