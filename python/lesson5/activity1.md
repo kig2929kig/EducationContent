@@ -5,7 +5,7 @@
 
 ```python
 for i in range(2):
-pass
+    pass
 agent.collect_all()
 agent.move(FORWARD, 5)
 agent.place(FORWARD)

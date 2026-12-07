@@ -8,9 +8,9 @@ agent.move(FORWARD, 5)
 pos(0, 0, 0)
 if True: 
     pass
-else: 
+elif True:
     pass
-elif:
+else: 
     pass
 while True:
     pass

@@ -12,9 +12,9 @@ for i in range(4):
       pass
 if True: 
     pass
-else: 
+elif True:
     pass
-elif:
+else: 
     pass
 ```
 

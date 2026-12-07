@@ -1,10 +1,11 @@
-### @hideIteration true 
+### @hideIteration true
 
 ```python
-player.say
+player.say()
 ```
-## Introduction @unplugged
-    No coding is needed now, please go back to the map by exiting the coding window.
 
-## Step 1 
-    No coding is needed now, please go back to the map by exiting the coding window.
+## 시작 @unplugged
+지금은 코딩이 필요하지 않습니다. 코딩 창을 닫고 맵으로 돌아가세요.
+
+## 1단계
+지금은 코딩이 필요하지 않습니다. 코딩 창을 닫고 맵으로 돌아가세요.

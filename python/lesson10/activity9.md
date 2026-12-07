@@ -6,7 +6,7 @@
 ```python
 agent.move(FORWARD, 5)
 pos(0, 0, 0)
-player.say("Finished")
+player.say("완료")
 agent.place(LEFT)
 agent.inspect(AgentInspection.BLOCK, DOWN) 
 agent.turn(RIGHT_TURN)
@@ -18,9 +18,9 @@ for i in range(10):
     pass
 if True: 
     pass
-else: 
+elif True:
     pass
-elif:
+else: 
     pass
 while True:
     pass

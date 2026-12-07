@@ -6,7 +6,7 @@
 ```python
 agent.move(FORWARD, 5)
 pos(0, 0, 0)
-player.say("Finished")
+player.say("완료")
 agent.place(LEFT)
 agent.inspect(AgentInspection.BLOCK, DOWN) 
 agent.turn(RIGHT_TURN)
@@ -18,9 +18,9 @@ for i in range(10):
     pass
 if True: 
     pass
-else: 
+elif True:
     pass
-elif:
+else: 
     pass
 while True:
     pass
@@ -38,12 +38,10 @@ while True:
 - 계산 결과가 **1**이면 **다이아몬드 블록**을 설치하세요.
 - 계산 결과가 **0**이면 **흙 블록**을 설치하세요.
 
-```python
-1. 10000 / 10000 + 64.64 + 64.64 - 72 - 57.28
-2. 64 / 4 + 64 / 64 - 128 / 8 - 1
-3. 19283746 / 19283746 - 1 + 1000 / 100 - 9
-4. 8 - 9 + 7 + 32 * 2 - 64 / 2 - 38
-```
+- 10000 / 10000 + 64.64 + 64.64 - 72 - 57.28
+- 64 / 4 + 64 / 64 - 128 / 8 - 1
+- 19283746 / 19283746 - 1 + 1000 / 100 - 9
+- 8 - 9 + 7 + 32 * 2 - 64 / 2 - 38
 
 ```template
 //다음 수식을 계산하세요: 10000 / 10000 + 64.64 + 64.64 - 72 - 57.28

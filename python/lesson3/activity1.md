@@ -2,7 +2,7 @@
 ### @explicitHints true
 
 ```python
-.
+fruit = "apple"
 ```
 
 # 활동 1 - 과일 순서 정렬하기

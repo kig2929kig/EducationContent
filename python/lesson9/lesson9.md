@@ -17,9 +17,9 @@ mobs.target(NEAREST_PLAYER)
 player.say("안녕하세요")
 if True: 
     pass
-else: 
+elif True:
     pass
-elif:
+else: 
     pass
 while True:
     pass
@@ -55,7 +55,7 @@ blocks.test_for_block(BLOCK_NAME, pos(0, 0, 0))
 **파트 1:** 에이전트가 위쪽에 있는 금 블록을
 공격할 수 있도록 새로운 함수를 작성하세요.
 
-`||mobs: mob spawn||` 명령어와
+`||mobs:spawn mob at position||` 명령어와
 **FIREWORKS_ROCKET**을 사용하여 폭죽 로켓을 발사하세요.
 
 공격에 성공한 금 블록은 사라지도록
@@ -78,7 +78,7 @@ positions.add(agent.get_position(), pos(0, 0, 0))
 **파트 2:** 에이전트가 두 번째 줄에 있는 금 블록도
 공격할 수 있도록 코드를 추가하세요.
 
-이를 위해 `||logic: elif||` 조건문을 추가하세요.
+이를 위해 `||logic:if else||` 조건문을 추가하세요.
 
 ## 4단계
 **활동 3 - 점수 시스템 만들기**
@@ -96,11 +96,11 @@ positions.add(agent.get_position(), pos(0, 0, 0))
 `||gameplay:show title||` 명령어를 사용하여
 게임 시작과 종료 시 화면에 안내 메시지를 표시하세요.
 
-다음 명령어를 사용하여 `||variable:score||` 변수를
+다음 명령어를 사용하여 `||variables:score||` 변수를
 전역 변수로 선언하세요.
 
-```
-global score 
+```python
+global score
 ```
 
 ### ~ tutorialhint
@@ -135,6 +135,6 @@ score = 0
 //두 번째 함수 호출하기                                          |활동 2 파트 1
 //gameplay title 명령어를 사용하여 게임 종료 화면 표시하기         |활동 3
 //에이전트의 위치에 번개 생성하기                                 |활동 3
-if score > 15
-player.execute("scoreboard players set @p score 15")
+if score > 15:
+    player.execute("scoreboard players set @p score 15")
 ```

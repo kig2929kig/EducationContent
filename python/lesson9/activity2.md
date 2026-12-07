@@ -18,9 +18,9 @@ for i in range(10):
     pass
 if True: 
     pass
-else: 
+elif True:
     pass
-elif:
+else: 
     pass
 while True:
     pass
