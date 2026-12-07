@@ -1,7 +1,7 @@
 ### @explicitHints true
 ### @hideIteration true 
 
-# 다이아몬드일까, 흙일까?
+# 활동 3 - 다이아몬드일까, 흙일까?
 
 ```python
 agent.move(FORWARD, 5)

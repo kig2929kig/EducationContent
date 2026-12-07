@@ -1,7 +1,7 @@
 ### @explicitHints true
 ### @hideIteration true 
 
-# 이 문법은 무엇일까!?
+# 활동 1 - 이 문법은 무엇일까!?
 
 ```python
 agent.move(FORWARD, 5)

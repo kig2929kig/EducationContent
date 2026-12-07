@@ -1,7 +1,7 @@
 ### @explicitHints true
 ### @hideIteration true 
 
-# 호박일까, 수박일까?
+# 활동 7 - 호박일까, 수박일까?
 
 ```python
 agent.move(FORWARD, 5)

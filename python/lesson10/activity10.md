@@ -1,7 +1,7 @@
 ### @explicitHints true
 ### @hideIteration true 
 
-# 리스트를 정리해 볼까요?
+# 활동 10 - 리스트를 정리해 볼까요?
 
 ```python
 agent.move(FORWARD, 5)

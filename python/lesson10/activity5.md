@@ -1,7 +1,7 @@
 ### @explicitHints true
 ### @hideIteration true 
 
-# 한 줄씩 이동하기
+# 활동 5 - 한 줄씩 이동하기
 
 ```python
 agent.move(FORWARD, 5)

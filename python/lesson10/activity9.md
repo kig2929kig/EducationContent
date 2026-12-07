@@ -1,7 +1,7 @@
 ### @explicitHints true
 ### @hideIteration true 
 
-# 에이전트의 미로 탈출
+# 활동 9 - 에이전트의 미로 탈출
 
 ```python
 agent.move(FORWARD, 5)

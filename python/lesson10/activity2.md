@@ -1,7 +1,7 @@
 ### @explicitHints true
 ### @hideIteration true 
 
-# 눈부신 조명 만들기
+# 활동 2 - 눈부신 조명 만들기
 
 ```python
 agent.move(FORWARD, 5)

@@ -1,7 +1,7 @@
 ### @explicitHints true
 ### @hideIteration true 
 
-# 다이아몬드 찾기
+# 활동 8 - 다이아몬드 찾기
 
 ```python
 agent.move(FORWARD, 5)

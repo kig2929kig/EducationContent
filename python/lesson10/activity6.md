@@ -1,7 +1,7 @@
 ### @explicitHints true
 ### @hideIteration true 
 
-# 땅속 깊은 곳의 광물 채굴하기
+# 활동 6 - 땅속 깊은 곳의 광물 채굴하기
 
 ```python
 agent.move(FORWARD, 5)
